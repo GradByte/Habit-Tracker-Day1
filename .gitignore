@@ -1,0 +1,118 @@
+# ===========================
+# Xcode
+# ===========================
+
+# Build products
+build/
+DerivedData/
+*.o
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Various settings
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+
+# Xcode Scheme files (keep shared schemes, ignore personal ones)
+!*.xcodeproj/xcshareddata/
+!*.xcodeproj/xcshareddata/xcschemes/
+*.xcodeproj/xcuserdata/
+
+# Xcode workspace personal settings
+*.xcworkspace/xcuserdata/
+!*.xcworkspace/xcshareddata/
+
+# Playground output files
+playground.xcworkspace
+
+# ===========================
+# Swift Package Manager
+# ===========================
+
+.build/
+.swiftpm/
+*.resolved
+
+# ===========================
+# CocoaPods (not used, but just in case)
+# ===========================
+
+Pods/
+Podfile.lock
+*.xcworkspace
+
+# ===========================
+# Carthage (not used, but just in case)
+# ===========================
+
+Carthage/Build/
+Carthage/Checkouts/
+
+# ===========================
+# macOS
+# ===========================
+
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.TemporaryItems
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+
+# ===========================
+# Simulator & Devices
+# ===========================
+
+*.moved-aside
+*.orig
+
+# ===========================
+# Environment & Secrets
+# ===========================
+
+.env
+*.pem
+*.p8
+*.p12
+*.mobileprovision
+AuthKey_*.p8
+GoogleService-Info.plist
+
+# ===========================
+# Fastlane
+# ===========================
+
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# ===========================
+# IDE
+# ===========================
+
+.cursor/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ===========================
+# Logs & Misc
+# ===========================
+
+*.log
+*.bak
+*.tmp
